@@ -5,3 +5,6 @@ csv_output_blocks, if on, it will output all blocks to generated patching standa
 |  Block name  | dmxadress            |
 | ------------ | -------------------- |
 |[Block name]  |  [dmxstart]-[dmxend] |
+
+## Class structure
+work in progress
