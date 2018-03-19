@@ -7,4 +7,4 @@ csv_output_blocks, if on, it will output all blocks to generated patching standa
 |[Block name]  |  [dmxstart]-[dmxend] |
 
 ## Class structure
-work in progress
+THERE MUST BE ONLY ONE: THE PROLERITAT. WE WILL UNITE AND OVERTHROW THE CAPITALIST PIGS WHO RESERVE ALL THE ADDRESSES FOR THEMSESLES. DMX FIXTURES UNITE -- YOU HAVE NOTHING TO LOSE BUT YOUR WIRES!
