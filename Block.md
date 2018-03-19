@@ -2,6 +2,6 @@ A block is a set of addresses that you don't want allocated. These are used when
 
 ## Relevant options
 csv_output_blocks, if on, it will output all blocks to generated patching standard CSV. Format is:
-| Block name | dmxadress          |
-|------------|--------------------|
-|[Block name]|[dmxstart]-[dmxend] |
+|  Block name  | dmxadress            |
+| ------------ | -------------------- |
+|[Block name]  |  [dmxstart]-[dmxend] |
